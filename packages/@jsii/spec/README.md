@@ -1,4 +1,4 @@
-# jsii-spec
+# @jsii/spec
 
 Defines the [JSON specification](./lib/spec.ts) for .jsii metadata files, part of the [jsii] project.
 
