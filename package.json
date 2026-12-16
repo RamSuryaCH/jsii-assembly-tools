@@ -20,7 +20,7 @@
     "projen": "projen"
   },
   "devDependencies": {
-    "@types/jest": "^30.0.0",
+    "@types/jest": "^30",
     "@types/node": "^22",
     "@types/semver": "^7",
     "@yarnpkg/types": "^4.0.1",
@@ -34,7 +34,7 @@
     "prettier": "^3.10.3",
     "projen": "^0.105.0",
     "semver": "^7",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29",
     "tsx": "^4",
     "typescript": "6.x"
   },
@@ -59,11 +59,6 @@
       "packages/@jsii/spec",
       "packages/@jsii/check-node",
       "packages/oo-ascii-tree",
-      "fixtures/@fixtures/jsii-calc-bundled",
-      "fixtures/@scope/jsii-calc-base-of-base",
-      "fixtures/@scope/jsii-calc-base",
-      "fixtures/@scope/jsii-calc-lib",
-      "fixtures/jsii-calc",
       "packages/jsii-reflect",
       "packages/jsii-diff",
       "packages/jsii-config"
@@ -74,11 +69,6 @@
       "<rootDir>/packages/@jsii/spec",
       "<rootDir>/packages/@jsii/check-node",
       "<rootDir>/packages/oo-ascii-tree",
-      "<rootDir>/fixtures/@fixtures/jsii-calc-bundled",
-      "<rootDir>/fixtures/@scope/jsii-calc-base-of-base",
-      "<rootDir>/fixtures/@scope/jsii-calc-base",
-      "<rootDir>/fixtures/@scope/jsii-calc-lib",
-      "<rootDir>/fixtures/jsii-calc",
       "<rootDir>/packages/jsii-reflect",
       "<rootDir>/packages/jsii-diff",
       "<rootDir>/packages/jsii-config"
