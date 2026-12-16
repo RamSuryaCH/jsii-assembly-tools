@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig-base.json",
+  "files": [],
+  "include": [],
+  "references": [
+    { "path": "packages/jsii-calc" },
+    { "path": "packages/jsii-config" },
+    { "path": "packages/jsii-diff" },
+    { "path": "packages/jsii-reflect" },
+    { "path": "packages/oo-ascii-tree" },
+    { "path": "packages/@jsii/check-node" },
+    { "path": "packages/@jsii/spec" },
+    { "path": "packages/@scope/jsii-calc-base-of-base" },
+    { "path": "packages/@scope/jsii-calc-base" },
+    { "path": "packages/@scope/jsii-calc-lib" }
+  ]
+}
