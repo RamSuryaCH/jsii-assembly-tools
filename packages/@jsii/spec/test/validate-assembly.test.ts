@@ -54,3 +54,40 @@ describe('can load older assemblies', () => {
     });
   }
 });
+
+describe('licenseIsSpdx', () => {
+  const legacySamplePath = resolve(
+    __dirname,
+    'test-data',
+    'previous-assemblies',
+    '0.21.2.jsii.json',
+  );
+
+  function loadLegacyAssembly(): Record<string, unknown> {
+    const data = JSON.parse(
+      readFileSync(legacySamplePath, { encoding: 'utf-8' }),
+    );
+    expect('licenseIsSpdx' in data).toBe(false);
+    return data;
+  }
+
+  test('accepts legacy assembly with licenseIsSpdx omitted', () => {
+    const data = loadLegacyAssembly();
+    expect(validateAssembly(data)).toBe(data);
+  });
+
+  test.each([true, false])('accepts licenseIsSpdx=%s', (licenseIsSpdx) => {
+    const data = { ...loadLegacyAssembly(), licenseIsSpdx };
+    expect(validateAssembly(data)).toBe(data);
+  });
+
+  test.each(['true', 1, null])(
+    'rejects non-boolean licenseIsSpdx=%j',
+    (licenseIsSpdx) => {
+      const data = { ...loadLegacyAssembly(), licenseIsSpdx };
+      expect(() => validateAssembly(data)).toThrow(
+        /licenseIsSpdx must be boolean/,
+      );
+    },
+  );
+});
